@@ -1,0 +1,749 @@
+#include<stdio.h>
+void main()
+{
+    printf("Enter the ATM Card....\n");
+    int x,y,z,u,pin=2132,pi,amount=50000,am,amount1=200000,pin1=9192;
+    do{
+    printf("1 For English\n2 For Hindi\n3 For Exit\n");
+    scanf("%d",&x);
+    switch(x)
+    {
+        //English
+        case 1:
+        printf("1 For Domestic Account\n2 For International Account\n");
+        scanf("%d",&y);
+        switch(y)
+        {
+            //Domestic Account
+            case 1:
+            printf("1 For Saving Account\n2 For Current Account\n");
+            scanf("%d",&z);
+            switch(z)
+            {
+                //saving account
+                case 1:
+                printf("1 For Withdrawl Amount\n2 For Deposite Amount\n3 For CheckBalance\n");
+                scanf("%d",&u);
+                switch(u)
+                {
+                    //withdrawl
+                    case 1:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin==pi)
+                    {
+                        printf("Enter the Amount : ");
+                        scanf("%d",&am);
+                        if((am<=10000)&&(am<=amount))
+                        {
+                            amount=amount-am;
+                            printf("Your Amount Withrawl Successfully\n");
+                            
+                            
+                        }
+                        else if((am>10000)&&(am<=amount))
+                        {
+                            printf("Please Enter Amount Less Than 10000\n");
+                        }
+                        else if((am<=10000)&&(am>amount))
+                        {
+                            printf("insufficent Balance\n");
+                        }
+                        else{
+                             printf("insufficent Balance\n");
+                        }
+                    }
+                    else{
+                        printf("Invalid pin\n");
+                    }
+            
+                    
+                    
+                    break;
+                    //deposite
+                    case 2:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin==pi)
+                    {
+                        printf("Enter the amount : ");
+                        scanf("%d",&am);
+                        if(am<=50000)
+                        {
+                            amount=amount+am;
+                            printf("Your Amount deposited Successfully\n");
+                        }
+                        else{
+                            printf("Pls Enter the less than 50000\n");
+                        }
+                        
+                    }
+                    else{
+                        printf("Invalid PIN....\n");
+                    }
+                    
+                    
+                    break;
+                    
+                    //checkbalance
+                    case 3:
+                    printf("Enter the pin : ");
+                    scanf("%d",&pi);
+                    if(pin==pi)
+                    {
+                        printf("Your Total Amount is : %d\n",amount);
+                    }
+                    else{
+                        printf("Invalid pin..\n");
+                    }
+                    
+                    break;
+                    
+                }
+                
+                
+                break;
+                //current account
+                case 2:
+                 printf("1 For Withdrawl Amount\n2 For Deposite Amount\n3 For CheckBalance\n");
+                scanf("%d",&u);
+                switch(u)
+                {
+                    //withdrawl
+                    case 1:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin1==pi)
+                    {
+                        printf("Enter the Amount : ");
+                        scanf("%d",&am);
+                        if((am<=25000)&&(am<=amount1))
+                        {
+                            amount1=amount1-am;
+                            printf("Your Amount Withrawl Successfully\n");
+                            
+                            
+                        }
+                        else if((am>10000)&&(am<=amount1))
+                        {
+                            printf("Please Enter Amount Less Than 10000\n");
+                        }
+                        else if((am<=10000)&&(am>amount1))
+                        {
+                            printf("insufficent Balance\n");
+                        }
+                        else{
+                             printf("insufficent Balance\n");
+                        }
+                    }
+                    else{
+                        printf("Invalid pin\n");
+                    }
+            
+                    
+                    
+                    break;
+                    //deposite
+                    case 2:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin1==pi)
+                    {
+                        printf("Enter the amount : ");
+                        scanf("%d",&am);
+                        if(am<=50000)
+                        {
+                            amount1=amount1+am;
+                            printf("Your Amount deposited Successfully\n");
+                        }
+                        else{
+                            printf("Pls Enter the less than 50000\n");
+                        }
+                        
+                    }
+                    else{
+                        printf("Invalid PIN....\n");
+                    }
+                    
+                    
+                    break;
+                    
+                    //checkbalance
+                    case 3:
+                    printf("Enter the pin : ");
+                    scanf("%d",&pi);
+                    if(pin1==pi)
+                    {
+                        printf("Your Total Amount is : %d\n",amount1);
+                    }
+                    else{
+                        printf("Invalid pin..\n");
+                    }
+                    
+                    break;
+                    
+                }
+                
+                
+                
+                break;
+                
+            }
+            
+            break;
+            //internation account
+            case 2:
+          printf("1 For Saving Account\n2 For Current Account\n");
+            scanf("%d",&z);
+            switch(z)
+            {
+                //saving account
+                case 1:
+                printf("1 For Withdrawl Amount\n2 For Deposite Amount\n3 For CheckBalance\n");
+                scanf("%d",&u);
+                switch(u)
+                {
+                    //withdrawl
+                    case 1:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin==pi)
+                    {
+                        printf("Enter the Amount : ");
+                        scanf("%d",&am);
+                        if((am<=10000)&&(am<=amount))
+                        {
+                            amount=amount-am;
+                            printf("Your Amount Withrawl Successfully\n");
+                            
+                            
+                        }
+                        else if((am>10000)&&(am<=amount))
+                        {
+                            printf("Please Enter Amount Less Than 10000\n");
+                        }
+                        else if((am<=10000)&&(am>amount))
+                        {
+                            printf("insufficent Balance\n");
+                        }
+                        else{
+                             printf("insufficent Balance\n");
+                        }
+                    }
+                    else{
+                        printf("Invalid pin\n");
+                    }
+            
+                    
+                    
+                    break;
+                    //deposite
+                    case 2:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin==pi)
+                    {
+                        printf("Enter the amount : ");
+                        scanf("%d",&am);
+                        if(am<=50000)
+                        {
+                            amount=amount+am;
+                            printf("Your Amount deposited Successfully\n");
+                        }
+                        else{
+                            printf("Pls Enter the less than 50000\n");
+                        }
+                        
+                    }
+                    else{
+                        printf("Invalid PIN....\n");
+                    }
+                    
+                    
+                    break;
+                    
+                    //checkbalance
+                    case 3:
+                    printf("Enter the pin : ");
+                    scanf("%d",&pi);
+                    if(pin==pi)
+                    {
+                        printf("Your Total Amount is : %d\n",amount);
+                    }
+                    else{
+                        printf("Invalid pin..\n");
+                    }
+                    
+                    break;
+                    
+                }
+                
+                
+                break;
+                //current account
+                case 2:
+                 printf("1 For Withdrawl Amount\n2 For Deposite Amount\n3 For CheckBalance\n");
+                scanf("%d",&u);
+                switch(u)
+                {
+                    //withdrawl
+                    case 1:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin1==pi)
+                    {
+                        printf("Enter the Amount : ");
+                        scanf("%d",&am);
+                        if((am<=25000)&&(am<=amount1))
+                        {
+                            amount1=amount1-am;
+                            printf("Your Amount Withrawl Successfully\n");
+                            
+                            
+                        }
+                        else if((am>10000)&&(am<=amount1))
+                        {
+                            printf("Please Enter Amount Less Than 10000\n");
+                        }
+                        else if((am<=10000)&&(am>amount1))
+                        {
+                            printf("insufficent Balance\n");
+                        }
+                        else{
+                             printf("insufficent Balance\n");
+                        }
+                    }
+                    else{
+                        printf("Invalid pin\n");
+                    }
+            
+                    
+                    
+                    break;
+                    //deposite
+                    case 2:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin1==pi)
+                    {
+                        printf("Enter the amount : ");
+                        scanf("%d",&am);
+                        if(am<=50000)
+                        {
+                            amount1=amount1+am;
+                            printf("Your Amount deposited Successfully\n");
+                        }
+                        else{
+                            printf("Pls Enter the less than 50000\n");
+                        }
+                        
+                    }
+                    else{
+                        printf("Invalid PIN....\n");
+                    }
+                    
+                    
+                    break;
+                    
+                    //checkbalance
+                    case 3:
+                    printf("Enter the pin : ");
+                    scanf("%d",&pi);
+                    if(pin1==pi)
+                    {
+                        printf("Your Total Amount is : %d\n",amount1);
+                    }
+                    else{
+                        printf("Invalid pin..\n");
+                    }
+                    
+                    break;
+                    
+                }
+                
+                
+                
+                break;
+                
+            }
+            
+            break;
+            
+        }
+        
+        
+        
+        break;
+        //Hindi
+        case 2:
+       printf("1 For Domestic Account\n2 For International Account\n");
+        scanf("%d",&y);
+        switch(y)
+        {
+            //Domestic Account
+            case 1:
+            printf("1 For Saving Account\n2 For Current Account\n");
+            scanf("%d",&z);
+            switch(z)
+            {
+                //saving account
+                case 1:
+                printf("1 For Withdrawl Amount\n2 For Deposite Amount\n3 For CheckBalance\n");
+                scanf("%d",&u);
+                switch(u)
+                {
+                    //withdrawl
+                    case 1:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin==pi)
+                    {
+                        printf("Enter the Amount : ");
+                        scanf("%d",&am);
+                        if((am<=10000)&&(am<=amount))
+                        {
+                            amount=amount-am;
+                            printf("Your Amount Withrawl Successfully\n");
+                            
+                            
+                        }
+                        else if((am>10000)&&(am<=amount))
+                        {
+                            printf("Please Enter Amount Less Than 10000\n");
+                        }
+                        else if((am<=10000)&&(am>amount))
+                        {
+                            printf("insufficent Balance\n");
+                        }
+                        else{
+                             printf("insufficent Balance\n");
+                        }
+                    }
+                    else{
+                        printf("Invalid pin\n");
+                    }
+            
+                    
+                    
+                    break;
+                    //deposite
+                    case 2:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin==pi)
+                    {
+                        printf("Enter the amount : ");
+                        scanf("%d",&am);
+                        if(am<=50000)
+                        {
+                            amount=amount+am;
+                            printf("Your Amount deposited Successfully\n");
+                        }
+                        else{
+                            printf("Pls Enter the less than 50000\n");
+                        }
+                        
+                    }
+                    else{
+                        printf("Invalid PIN....\n");
+                    }
+                    
+                    
+                    break;
+                    
+                    //checkbalance
+                    case 3:
+                    printf("Enter the pin : ");
+                    scanf("%d",&pi);
+                    if(pin==pi)
+                    {
+                        printf("Your Total Amount is : %d\n",amount);
+                    }
+                    else{
+                        printf("Invalid pin..\n");
+                    }
+                    
+                    break;
+                    
+                }
+                
+                
+                break;
+                //current account
+                case 2:
+                 printf("1 For Withdrawl Amount\n2 For Deposite Amount\n3 For CheckBalance\n");
+                scanf("%d",&u);
+                switch(u)
+                {
+                    //withdrawl
+                    case 1:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin1==pi)
+                    {
+                        printf("Enter the Amount : ");
+                        scanf("%d",&am);
+                        if((am<=25000)&&(am<=amount1))
+                        {
+                            amount1=amount1-am;
+                            printf("Your Amount Withrawl Successfully\n");
+                            
+                            
+                        }
+                        else if((am>10000)&&(am<=amount1))
+                        {
+                            printf("Please Enter Amount Less Than 10000\n");
+                        }
+                        else if((am<=10000)&&(am>amount1))
+                        {
+                            printf("insufficent Balance\n");
+                        }
+                        else{
+                             printf("insufficent Balance\n");
+                        }
+                    }
+                    else{
+                        printf("Invalid pin\n");
+                    }
+            
+                    
+                    
+                    break;
+                    //deposite
+                    case 2:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin1==pi)
+                    {
+                        printf("Enter the amount : ");
+                        scanf("%d",&am);
+                        if(am<=50000)
+                        {
+                            amount1=amount1+am;
+                            printf("Your Amount deposited Successfully\n");
+                        }
+                        else{
+                            printf("Pls Enter the less than 50000\n");
+                        }
+                        
+                    }
+                    else{
+                        printf("Invalid PIN....\n");
+                    }
+                    
+                    
+                    break;
+                    
+                    //checkbalance
+                    case 3:
+                    printf("Enter the pin : ");
+                    scanf("%d",&pi);
+                    if(pin1==pi)
+                    {
+                        printf("Your Total Amount is : %d\n",amount1);
+                    }
+                    else{
+                        printf("Invalid pin..\n");
+                    }
+                    
+                    break;
+                    
+                }
+                
+                
+                
+                break;
+                
+            }
+            
+            break;
+            //internation account
+            case 2:
+          printf("1 For Saving Account\n2 For Current Account\n");
+            scanf("%d",&z);
+            switch(z)
+            {
+                //saving account
+                case 1:
+                printf("1 For Withdrawl Amount\n2 For Deposite Amount\n3 For CheckBalance\n");
+                scanf("%d",&u);
+                switch(u)
+                {
+                    //withdrawl
+                    case 1:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin==pi)
+                    {
+                        printf("Enter the Amount : ");
+                        scanf("%d",&am);
+                        if((am<=10000)&&(am<=amount))
+                        {
+                            amount=amount-am;
+                            printf("Your Amount Withrawl Successfully\n");
+                            
+                            
+                        }
+                        else if((am>10000)&&(am<=amount))
+                        {
+                            printf("Please Enter Amount Less Than 10000\n");
+                        }
+                        else if((am<=10000)&&(am>amount))
+                        {
+                            printf("insufficent Balance\n");
+                        }
+                        else{
+                             printf("insufficent Balance\n");
+                        }
+                    }
+                    else{
+                        printf("Invalid pin\n");
+                    }
+            
+                    
+                    
+                    break;
+                    //deposite
+                    case 2:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin==pi)
+                    {
+                        printf("Enter the amount : ");
+                        scanf("%d",&am);
+                        if(am<=50000)
+                        {
+                            amount=amount+am;
+                            printf("Your Amount deposited Successfully\n");
+                        }
+                        else{
+                            printf("Pls Enter the less than 50000\n");
+                        }
+                        
+                    }
+                    else{
+                        printf("Invalid PIN....\n");
+                    }
+                    
+                    
+                    break;
+                    
+                    //checkbalance
+                    case 3:
+                    printf("Enter the pin : ");
+                    scanf("%d",&pi);
+                    if(pin==pi)
+                    {
+                        printf("Your Total Amount is : %d\n",amount);
+                    }
+                    else{
+                        printf("Invalid pin..\n");
+                    }
+                    
+                    break;
+                    
+                }
+                
+                
+                break;
+                //current account
+                case 2:
+                 printf("1 For Withdrawl Amount\n2 For Deposite Amount\n3 For CheckBalance\n");
+                scanf("%d",&u);
+                switch(u)
+                {
+                    //withdrawl
+                    case 1:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin1==pi)
+                    {
+                        printf("Enter the Amount : ");
+                        scanf("%d",&am);
+                        if((am<=25000)&&(am<=amount1))
+                        {
+                            amount1=amount1-am;
+                            printf("Your Amount Withrawl Successfully\n");
+                            
+                            
+                        }
+                        else if((am>10000)&&(am<=amount1))
+                        {
+                            printf("Please Enter Amount Less Than 10000\n");
+                        }
+                        else if((am<=10000)&&(am>amount1))
+                        {
+                            printf("insufficent Balance\n");
+                        }
+                        else{
+                             printf("insufficent Balance\n");
+                        }
+                    }
+                    else{
+                        printf("Invalid pin\n");
+                    }
+            
+                    
+                    
+                    break;
+                    //deposite
+                    case 2:
+                    printf("Enter the PIN : ");
+                    scanf("%d",&pi);
+                    if(pin1==pi)
+                    {
+                        printf("Enter the amount : ");
+                        scanf("%d",&am);
+                        if(am<=50000)
+                        {
+                            amount1=amount1+am;
+                            printf("Your Amount deposited Successfully\n");
+                        }
+                        else{
+                            printf("Pls Enter the less than 50000\n");
+                        }
+                        
+                    }
+                    else{
+                        printf("Invalid PIN....\n");
+                    }
+                    
+                    
+                    break;
+                    
+                    //checkbalance
+                    case 3:
+                    printf("Enter the pin : ");
+                    scanf("%d",&pi);
+                    if(pin1==pi)
+                    {
+                        printf("Your Total Amount is : %d\n",amount1);
+                    }
+                    else{
+                        printf("Invalid pin..\n");
+                    }
+                    
+                    break;
+                    
+                }
+                
+                
+                
+                break;
+                
+            }
+            
+            break;
+            
+        }
+        
+        
+        
+        
+        break;
+        case 3:
+        printf("Thank you for using these atm or aana\n");
+        break;
+    }
+    }while(x!=3);
+}
